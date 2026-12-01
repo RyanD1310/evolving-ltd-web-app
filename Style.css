@@ -1,28 +1,72 @@
-
 body {
-    font-family: Arial;
-    background-color: lightgrey;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #052e16, #16a34a);
     text-align: center;
+    margin: 0;
+    padding: 30px;
+    min-height: 100vh;
+    box-sizing: border-box;
 }
 
 h1 {
-    color: darkblue;
+    color: white;
+    font-size: 36px;
+}
+
+h2 {
+    color: #dcfce7;
+    font-weight: normal;
 }
 
 form {
     background-color: white;
-    padding: 20px;
+    padding: 25px;
     margin: 30px auto;
-    width: 300px;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: left;
+    box-sizing: border-box;
+}
+
+label {
+    font-weight: bold;
+    color: #14532d;
 }
 
 input, textarea {
-    margin: 10px;
-    padding: 8px;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #16a34a;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
 }
 
 button {
-    background-color: darkblue;
+    background-color: #15803d;
     color: white;
-    padding: 10px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #14532d;
 }
