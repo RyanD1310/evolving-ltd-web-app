@@ -1,28 +1,57 @@
-
 body {
-    font-family: Arial;
-    background-color: lightgrey;
+    font-family: Arial, sans-serif;
+    background-color: #e8eef5;
     text-align: center;
+    margin: 0;
+    padding: 30px;
 }
 
 h1 {
-    color: darkblue;
+    color: #123456;
+}
+
+h2 {
+    color: #333333;
 }
 
 form {
     background-color: white;
-    padding: 20px;
+    padding: 25px;
     margin: 30px auto;
-    width: 300px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px lightgrey;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
 }
 
 input, textarea {
-    margin: 10px;
-    padding: 8px;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
 }
 
 button {
-    background-color: darkblue;
+    background-color: #123456;
     color: white;
-    padding: 10px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #245789;
 }
