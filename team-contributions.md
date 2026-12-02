@@ -9,14 +9,15 @@
 - Responsibilities:
 7. Identify limitations, residual risks, unsuccessful functionality and lessons learned honestly. 
 8. Recommend proportionate future development based on business value, reliability, security and sustainability.
- **Individual Technical Contributions**
-- Improved the website design, including the background, font, colours and form layout.
-- Connected the CSS file to the HTML page.
-- Added input validation and a basic security policy.
-- Tested the form to check that input restrictions work correctly.
-- Resolved a merge conflict using Git and Command Prompt.
-- Merged the website design changes into the main branch and deployed the website using GitHub Pages.
-- Identified areas for improvement, such as backend processing and server-side validation.
+Created an automated security checking workflow using GitHub Actions.
+- Configured automatic checks for the Content Security Policy and form validation settings.
+- Tested the workflow on the Development branch and confirmed that the checks passed successfully.
+- Identified and resolved a Node.js compatibility warning by updating the checkout action.
+- Created a pull request and successfully merged the security workflow into the main branch.
+- Verified that the automated security checks and website deployment passed successfully after merging.
+- Improved the maintainability and reliability of the project through automated testing.
+- Identified the limitations of the automated checks, including the need for more comprehensive security testing and server-side validation in future development.
+
   
 ## Nahid
 - Responsibilities:
