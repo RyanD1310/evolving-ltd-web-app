@@ -1,0 +1,36 @@
+name: Website Health Monitoring
+
+on:
+  push:
+    branches:
+      - nahid-monitoring
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+
+    steps:
+      - name: Check website availability
+        run: |
+          echo "Checking Evolving Ltd website..."
+          date -u
+
+          curl --fail --silent --show-error \
+            --location --max-time 30 \
+            --output /dev/null \
+            --write-out "HTTP status: %{http_code}\nResponse time: %{time_total}s\n" \
+            https://ryand1310.github.io/evolving-ltd-web-app/
+
+          echo "Website health check passed."
+
+      - name: Report website failure
+        if: failure()
+        run: |
+          echo "::error::Evolving Ltd website health check failed."
