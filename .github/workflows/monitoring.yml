@@ -26,7 +26,7 @@ jobs:
             --location --max-time 30 \
             --output /dev/null \
             --write-out "HTTP status: %{http_code}\nResponse time: %{time_total}s\n" \
-            https://ryand1310.github.io/evolving-ltd-web-app/
+            https://ryand1310.github.io/evolving-ltd-web-app/monitoring-test-failure.html
 
           echo "Website health check passed."
 
